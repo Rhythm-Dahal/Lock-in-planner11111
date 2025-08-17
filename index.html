@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LockIn Planner</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-lock"></i> LockIn Planner</h1>
+            <p id="todayDate">Loading...</p>
+            <p class="planner-description">The only planner that keeps you focused on what matters right now. Live in the moment, not the future or past.</p>
+            <a href="https://www.linkedin.com/in/rhythm-dahal-6b667527b/" target="_blank" rel="noopener noreferrer" class="linkedin-link">
+                <i class="fab fa-linkedin"></i> View my LinkedIn
+            </a>
+            <p class="creator-credit">Created by Rhythm Dahal</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Add Plan Section -->
+            <div class="add-section">
+                <h2><i class="fas fa-plus"></i> Add to Today's Plan</h2>
+                <div class="input-group">
+                    <input type="text" id="planInput" placeholder="Type what you want to add to today's plan..." maxlength="100">
+                    <input type="time" id="planTime" class="time-input">
+                    <button id="addButton" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Add
+                    </button>
+                </div>
+            </div>
+
+            <!-- Today's Plan -->
+            <div class="plan-section">
+                <h2><i class="fas fa-list"></i> Today's Plan</h2>
+                <div id="planList" class="plan-list">
+                    <p class="empty-message">No plans for today yet. Add something above!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Real-time planner, <a href="https://www.linkedin.com/in/rhythm-dahal-6b667527b/" target="_blank" rel="noopener noreferrer">Rhythm Dahal</a> 2025 All Rights Reserved</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
